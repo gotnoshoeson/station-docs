@@ -10,7 +10,7 @@ You only have to do this once. Budget about ten minutes, and don't rush the back
 
 ## 1. Install a wallet
 
-Station works with any browser wallet that supports Polkadot's Asset Hub. **[MetaMask](https://metamask.io/)** is the most common choice and the one these docs assume; **[Talisman](https://talisman.xyz/)** works too and is built for the Polkadot ecosystem.
+Station works with any browser wallet that supports Polkadot's Asset Hub. **[MetaMask](https://metamask.io/)** is the most common choice and the one these docs assume; **[Talisman](https://talisman.xyz/)** works too and is built for the Polkadot ecosystem. You can also connect a wallet on your phone through WalletConnect.
 
 Polkadot's own guide walks through both: [Wallets for Polkadot Smart Contracts](https://docs.polkadot.com/smart-contracts/integrations/wallets/).
 
@@ -41,8 +41,8 @@ MetaMask can hold many accounts. **The account you're connected with when you de
 
 1. Open your Station dashboard and log in.
 2. On first login you'll be asked to **choose your chain**. Pick **Polkadot Hub TestNet**. (Your node restarts briefly to apply it. You can change this in [Settings](../features/settings.md) — but only until your first contract is deployed, after which it's locked.)
-3. Click **Connect Wallet** in the wallet status bar at the top of the page.
-4. Approve the connection in MetaMask.
+3. Click **Connect Wallet** in the wallet status bar at the top of the page. A dialog lists the wallets in your browser: pick yours, or choose **Use WalletConnect** to connect a wallet on your phone with a QR code.
+4. Approve the connection in your wallet.
 
 Your address appears in the status bar once you're connected.
 
