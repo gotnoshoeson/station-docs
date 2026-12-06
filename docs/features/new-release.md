@@ -24,7 +24,7 @@ Upload a cover image (recommended, up to 5 MB), then fill in the album fields �
 **Optional**
 
 - **Album cover** image (up to 5 MB)
-- **Release Type** — Single, EP, Album, Compilation, Demo, Live, or Soundtrack
+- **Release Type** — Single, EP, Album, Compilation, or Demo
 - **Primary Genre** and **Secondary Genre**
 - **Label Name** — defaults to "Independent"
 - **Copyright Line (℗)** — your sound-recording copyright, e.g. "℗ 2026 Artist Name"
