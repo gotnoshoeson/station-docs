@@ -67,8 +67,8 @@ A status box shows which node ETH-RPC is reading from. If a node stops answering
   - **Disabled** — don't check for updates
 - When an update is ready, the app shows the exact commands to run on your server:
   ```bash
-  docker compose pull station
-  docker compose up -d station
+  docker compose pull
+  docker compose up -d
   ```
   Your data and settings are preserved through the update.
 
