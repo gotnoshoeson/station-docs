@@ -28,6 +28,8 @@ A one-time setup step:
 
 Once deployed, your Fan Club shows a **Deployed** badge and its contract address.
 
+Until you create your first FanPin generation, the Fan Club panel shows a **Not Active** tag: fans can't support it yet.
+
 ## 2. Create a FanPin generation
 
 Each generation has no limit and only is only available to mint until you create a new generation. In the **Create FanPin** form, set:
