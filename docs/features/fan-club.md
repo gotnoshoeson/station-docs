@@ -32,17 +32,17 @@ Once deployed, your Fan Club shows a **Deployed** badge and its contract address
 
 Each generation has no limit and only is only available to mint until you create a new generation. In the **Create FanPin** form, set:
 
-- **Token Fee** — minimum donation amount (in the native token)
+- **Minimum Support Value** — minimum donation amount (in the native token)
 - **FanPin Image** — the pin artwork (up to 10 MB)
 - **Description** — what this generation is about, put whatever info you want here, or don't
 
-Choose **Create FanPin** to publish it on-chain. It becomes your **active** generation — the one new fans mint — and the **Active FanPin** panel shows its artwork, generation number, and fee.
+Choose **Create FanPin** to publish it on-chain. It becomes your **active** generation — the one new fans mint — and the **Active FanPin** panel shows its artwork, generation number, and minimum support value.
 
 Create a new generation whenever you want. When you create a new generation, the previous generation is no longer available. This means, over time, your supporters can be identified in cohorts of fans. Station currently provides one way of using this data; giving privileged access to your music to supporters at your discretion. But we're pretty sure you can come up with some great ideas to give back to your community too, and we're working on this too.
 
 ## 3. See your supporters
 
-**FanPin History** lists every generation you've created, newest first — each with its artwork, fee, description, and **mint count**. Click any generation to open its **supporter list**: the fans who minted it, how much they paid, when, and a link to view each transaction on the block explorer.
+**FanPin History** lists every generation you've created, newest first — each with its artwork, minimum support value, description, and **mint count**. Click any generation to open its **supporter list**: the fans who minted it, how much they paid, when, and a link to view each transaction on the block explorer.
 
 ## 4. Get paid
 
