@@ -33,7 +33,7 @@ Manage these in [Catalog](./catalog.md), and add more through [New Release](./ne
 
 ### Wallet status
 
-A wallet indicator in the top-right shows whether your crypto wallet is connected. Connecting a wallet is what unlocks the on-chain features — [Fan Club](./fan-club.md), [Storefront](./storefront.md), and [Treasury](./treasury.md).
+A wallet indicator in the top-right shows whether your crypto wallet is connected. Connecting a wallet is what unlocks the on-chain features — [Fan Club](./fan-club.md), [Storefront](./storefront.md), and [Treasury](./treasury.md). Click it to see your EVM address and your Kusama Hub address, copy either one, or disconnect.
 
 ### Revenue and transactions
 
